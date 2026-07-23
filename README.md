@@ -14,7 +14,14 @@ Bloom is a Flutter plant care app that helps users organize their plants, track 
 
 ## 📸 Screenshots
 
-
+<p float="left">
+  <img src="assets/images/bloom/1.png" width="200"/>
+  <img src="assets/images/bloom/2.png" width="200"/>
+  <img src="assets/images/bloom/3.png" width="200"/>
+  <img src="assets/images/bloom/4.png" width="200"/>
+  <img src="assets/images/bloom/5.png" width="200"/>
+  <img src="assets/images/bloom/6.png" width="200"/>
+</p>
 
 ---
 
