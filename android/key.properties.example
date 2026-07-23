@@ -1,0 +1,13 @@
+# Copy this file to `key.properties` (same folder) and fill in real values.
+# `key.properties` is gitignored — never commit your keystore or passwords.
+#
+# Generate an upload keystore first:
+#   keytool -genkey -v -keystore ~/bloom-upload.jks \
+#           -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+#
+# storeFile can be an absolute path (recommended) or relative to android/app.
+
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=/absolute/path/to/bloom-upload.jks
